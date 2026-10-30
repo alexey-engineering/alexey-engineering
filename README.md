@@ -4,9 +4,9 @@
 ![focus](https://img.shields.io/badge/focus-ML%20%2F%20Data-1565C0)
 ![location](https://img.shields.io/badge/México-remote%20international-6A1B9A)
 
-<h1>· ˙ · ˙ · &nbsp;AlejandroDEV</h1>
+<h1>· ˙ · ˙ · &nbsp;AlejandroML.DEV · ˙ · ˙ · </h1>
 
-<h3>Mathematics —◆— Data —◆— Machine Learning —◆— Engineering</h3>
+<h3>Mathematics —— Data —— Machine Learning —— Engineering</h3>
 
 <p><strong>I build systems for questions that are difficult to answer.</strong></p>
 
@@ -14,7 +14,7 @@
 &nbsp;&nbsp;&nbsp;
 <a href="https://substack.com/@15thfebruarydev"><img src="https://cdn.simpleicons.org/substack/FF6719" height="19" alt="Substack" /></a>
 
-˙ · ˙ · ˙ · ◆ · ˙ · ˙ · ˙
+
 
 </div>
 
