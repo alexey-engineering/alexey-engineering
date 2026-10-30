@@ -4,7 +4,7 @@
 ![focus](https://img.shields.io/badge/focus-ML%20%2F%20Data-1565C0)
 ![location](https://img.shields.io/badge/México-remote%20international-6A1B9A)
 
-<h1>· ˙ · ˙ · &nbsp;AlejandroML.DEV · ˙ · ˙ · </h1>
+<h1>· ˙ · ˙ · &nbsp;AlejandroML - DEV · ˙ · ˙ · </h1>
 
 <h3>Mathematics —— Data —— Machine Learning —— Engineering</h3>
 
