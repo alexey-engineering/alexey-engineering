@@ -4,15 +4,24 @@
 ![focus](https://img.shields.io/badge/focus-ML%20%2F%20Data-1565C0)
 ![location](https://img.shields.io/badge/México-remote%20international-6A1B9A)
 
-<h1>· ˙ · ˙ · &nbsp;AlejandroML - DEV · ˙ · ˙ · </h1>
+<h1> &nbsp;Alexey Engineering</h1>
 
 <h3>Mathematics —— Data —— Machine Learning —— Engineering</h3>
 
 <p><strong>I build systems for questions that are difficult to answer.</strong></p>
 
-<a href="https://x.com/15thFebruaryDEV"><img src="https://cdn.simpleicons.org/x/9CA3AF" height="19" alt="X" /></a>
+
+<a href="https://www.instagram.com/alexey.engineering"><img src="https://cdn.simpleicons.org/instagram/E4405F" height="19" alt="Instagram" /></a>
 &nbsp;&nbsp;&nbsp;
-<a href="https://substack.com/@15thfebruarydev"><img src="https://cdn.simpleicons.org/substack/FF6719" height="19" alt="Substack" /></a>
+<a href="https://substack.com/@alexeyengineering"><img src="https://cdn.simpleicons.org/substack/FF6719" height="19" alt="Substack" /></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://x.com/alexey_eng"><img src="https://cdn.simpleicons.org/x/9CA3AF" height="19" alt="X" /></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/alejandro-lupercio/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" height="20" />
+</a>
+
+
 
 
 
