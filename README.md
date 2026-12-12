@@ -23,13 +23,13 @@ Math is how I learned to make a question precise; data and software are how I tr
 <div align="center">
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/data-mobile.svg">
-  <img src="assets/data.svg" width="860" alt="Data × Humans. What can we discover about people when we learn to listen to data? Human question → measurement → statistical evidence → model → useful system">
+  <source media="(max-width: 600px)" srcset="assets/method-mobile.svg">
+  <img src="assets/method.svg" width="860" alt="From question to system. Turning complex questions into reliable, useful systems. Question → measurement → statistical evidence → model → useful system">
 </picture>
 
 </div>
 
-Behavior, health, society, emotions, and decisions: these are the questions that pull me in.
+From health and society to business and technology: I'm drawn to questions where better evidence leads to better decisions.
 
 My approach is grounded in scientific reasoning: define what can be measured, examine the evidence, quantify uncertainty, build a model when it helps, and acknowledge its limitations.
 
