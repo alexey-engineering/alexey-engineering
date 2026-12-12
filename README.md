@@ -1,31 +1,18 @@
-
 <div align="center">
 
-![status](https://img.shields.io/badge/status-building-2E7D32)
-![focus](https://img.shields.io/badge/focus-ML%20%2F%20AI-1565C0)
-![location](https://img.shields.io/badge/México-remote%20international-6A1B9A)
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/header-mobile.svg">
+  <img src="assets/header.svg" width="860" alt="Hi, I’m Alejandro. I build systems for difficult questions.">
+</picture>
 
-<h1>𝙰𝚕𝚎𝚡𝚎𝚢 𝙴𝚗𝚐𝚒𝚗𝚎𝚎𝚛𝚒𝚗𝚐</h1>
-
-<a href="https://alexey-engineering.github.io/portfolio/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" height="35" />
-</a>
-
-<h3>𝑀𝑎𝑡ℎ𝑒𝑚𝑎𝑡𝑖𝑐𝑠 —— 𝐷𝑎𝑡𝑎 —— 𝑀𝐿 & 𝐴𝐼 𝐸𝑛𝑔𝑖𝑛𝑒𝑒𝑟𝑖𝑛𝑔</h3>
-
-<p>𝙸 𝚋𝚞𝚒𝚕𝚍 𝚜𝚢𝚜𝚝𝚎𝚖𝚜 𝚏𝚘𝚛 𝚚𝚞𝚎𝚜𝚝𝚒𝚘𝚗𝚜 𝚝𝚑𝚊𝚝 𝚊𝚛𝚎 𝚍𝚒𝚏𝚏𝚒𝚌𝚞𝚕𝚝 𝚝𝚘 𝚊𝚗𝚜𝚠𝚎𝚛.</p>
-
-<a href="https://www.instagram.com/alexey.engineering">Instagram ↗</a>
-&nbsp; · &nbsp;
-<a href="https://substack.com/@alexeyengineering">Substack ↗</a>
-&nbsp; · &nbsp;
-<a href="https://x.com/alexey_eng">X ↗</a>
-&nbsp; · &nbsp;
-<a href="https://www.linkedin.com/in/alejandro-lupercio/">LinkedIn ↗</a>
+<a href="https://alexey-engineering.github.io/portfolio/"><img src="assets/btn-portfolio.svg" height="44" alt="See my portfolio"></a>
+<a href="https://www.linkedin.com/in/alejandro-lupercio/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
+<a href="https://www.instagram.com/alexey.engineering"><img src="assets/btn-instagram.svg" height="44" alt="Instagram"></a>
+<a href="https://www.youtube.com/@alexey-engineering"><img src="assets/btn-youtube.svg" height="44" alt="YouTube"></a>
+<a href="https://x.com/alexey_eng"><img src="assets/btn-x.svg" height="44" alt="X"></a>
+<a href="https://substack.com/@alexeyengineering"><img src="assets/btn-substack.svg" height="44" alt="Substack"></a>
 
 </div>
-
----
 
 I’m a **Mathematics graduate** focused on **Data, Machine Learning & AI Engineering**, working at the intersection of mathematical reasoning, statistical modeling, and software engineering.
 
@@ -33,9 +20,14 @@ I'm interested in turning complex questions into reliable, reproducible, and use
 
 Math is how I learned to make a question precise; data and software are how I try to answer it.
 
-## 𝗗𝗮𝘁𝗮 × 𝗛𝘂𝗺𝗮𝗻𝘀
+<div align="center">
 
-> 𝑊ℎ𝑎𝑡 𝑐𝑎𝑛 𝑤𝑒 𝑑𝑖𝑠𝑐𝑜𝑣𝑒𝑟 𝑎𝑏𝑜𝑢𝑡 𝑝𝑒𝑜𝑝𝑙𝑒 𝑤ℎ𝑒𝑛 𝑤𝑒 𝑙𝑒𝑎𝑟𝑛 𝑡𝑜 𝑙𝑖𝑠𝑡𝑒𝑛 𝑡𝑜 𝑑𝑎𝑡𝑎?
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/data-mobile.svg">
+  <img src="assets/data.svg" width="860" alt="Data × Humans. What can we discover about people when we learn to listen to data? Human question → measurement → statistical evidence → model → useful system">
+</picture>
+
+</div>
 
 Behavior, health, society, emotions, and decisions: these are the questions that pull me in.
 
@@ -43,39 +35,51 @@ My approach is grounded in scientific reasoning: define what can be measured, ex
 
 The objective is not simply to build models, but to develop systems that make knowledge accessible, decisions better informed, and complex problems more tractable.
 
-`human question` → `measurement` → `statistical evidence` → `model` → `useful system`
-
-## 𝗜𝗻 𝘁𝗵𝗲 𝘁𝗼𝗼𝗹𝗸𝗶𝘁
-
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,postgres,sklearn,pytorch,git,docker,gcp,githubactions&perline=8&theme=light" alt="Python, PostgreSQL, scikit-learn, PyTorch, Git, Docker, Google Cloud, GitHub Actions" />
+<a href="https://alexey-engineering.github.io/portfolio/#work">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/projects-mobile.svg">
+  <img src="assets/projects.svg" width="860" alt="Selected work: my latest research projects, linked below">
+</picture>
+</a>
+
+<p><sub>
+<!-- projects:start -->
+<a href="https://github.com/alexey-engineering/postmarket-promises">Postmarket&nbsp;Promises</a> ·
+<a href="https://github.com/alexey-engineering/device-recall-recurrence">Device&nbsp;Recall&nbsp;Recurrence</a> ·
+<a href="https://github.com/alexey-engineering/dialysis-transplant-gap">Dialysis&nbsp;Transplant&nbsp;Gap</a> ·
+<a href="https://github.com/alexey-engineering/cardiometabolic-health-intelligence">Cardiometabolic&nbsp;Health&nbsp;Intelligence</a> ·
+<a href="https://github.com/alexey-engineering/American-Business-Lifecycle">American&nbsp;Business&nbsp;Lifecycle</a> ·
+<a href="https://github.com/alexey-engineering/do-protests-work">Do&nbsp;Protests&nbsp;Work?</a>
+<!-- projects:end -->
+</sub></p>
 
 </div>
 
-𝟶𝟷 / 𝙳𝙰𝚃𝙰 & 𝙼𝙰𝚃𝙷𝙴𝙼𝙰𝚃𝙸𝙲𝚂  
-Python · SQL · PostgreSQL · pandas · NumPy · probability · statistics · optimization
+<div align="center">
 
-𝟶𝟸 / 𝙼𝙰𝙲𝙷𝙸𝙽𝙴 𝙻𝙴𝙰𝚁𝙽𝙸𝙽𝙶  
-scikit-learn · PyTorch · statistical modeling · model evaluation · inference
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/toolkit-mobile.svg">
+  <img src="assets/toolkit.svg" width="860" alt="What I work with. Data and mathematics: Python, SQL, PostgreSQL, pandas, NumPy, probability, statistics, optimization. Machine learning: scikit-learn, PyTorch, statistical modeling, model evaluation, inference. Engineering: Git, Docker, GCP, GitHub Actions, automation, reproducibility. On my learning path: DuckDB, dbt, Power BI, data engineering, MLOps, AI engineering, cloud architecture.">
+</picture>
 
-𝟶𝟹 / 𝙴𝙽𝙶𝙸𝙽𝙴𝙴𝚁𝙸𝙽𝙶  
-Git · Docker · GCP · GitHub Actions · automation · reproducibility
-
-**On my learning path:** DuckDB · dbt · Power BI · Data Engineering · MLOps · AI Engineering · cloud architecture
-
-## 𝗡𝗼𝘁𝗲𝘀 & 𝗲𝘅𝗽𝗲𝗿𝗶𝗺𝗲𝗻𝘁𝘀
-
-I write about mathematics, data, machine learning, software engineering, and the process of turning ideas into working systems.
-
-A space for technical notes, experiments, open questions, and lessons learned through building.
+</div>
 
 <div align="center">
 
-<a href="https://substack.com/@alexeyengineering">Read on Substack ↗</a>
+<a href="https://substack.com/@alexeyengineering">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/notes-mobile.svg">
+  <img src="assets/notes.svg" width="860" alt="Notes &amp; experiments. I write about mathematics, data, machine learning, software engineering, and the process of turning ideas into working systems. Read on Substack.">
+</picture>
+</a>
 
-<br><br>
+<img src="assets/heart.svg" width="560" alt="Love is the answer to all questions, may your heart guide your path">
 
-<sub>🇲🇽 Based in Mexico · Open to remote international opportunities</sub>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/place-mobile.svg">
+  <img src="assets/place.svg" width="620" alt="Based in Mexico · Open to remote international opportunities">
+</picture>
 
 </div>
